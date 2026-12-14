@@ -5,12 +5,12 @@ class Solution {
         }
         else if(n < 10){
             return false;
-        }else{}
+        }else{
         int sum = 0;
         while(n != 0){
             int temp = (n % 10);
             sum = sum + (temp * temp);
             n /= 10; 
         }
-        return isHappy(sum);
+        return isHappy(sum);}
     }}
