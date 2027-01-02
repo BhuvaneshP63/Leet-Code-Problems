@@ -13,8 +13,8 @@ class Solution {
         }
         return res.toString();
     }
-    public static String solve(int n){
-        if(n == 1){
+    public String countAndSay(int n) {
+       if(n == 1){
             return "1";
         }
         String num = "1";
@@ -22,8 +22,5 @@ class Solution {
             num = result(num);
         }
         return num;
-    }
-    public String countAndSay(int n) {
-       return solve(n);
     }
 }
