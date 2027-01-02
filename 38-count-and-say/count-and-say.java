@@ -1,17 +1,17 @@
 import java.util.*;
 class Solution {
     public static String result(String s){
-        String res = "";
+        StringBuilder res = new StringBuilder();
         int count = 1;
         for(int j = 0 ; j < s.length() ; j ++){
             if(j+1 < s.length() && s.charAt(j) == s.charAt(j+1)){
                 count ++;
             }else{
-                res = res + count + s.charAt(j);
+                res.append(count).append(s.charAt(j));
                 count = 1;
             }
         }
-        return res;
+        return res.toString();
     }
     public static String solve(int n){
         if(n == 1){
